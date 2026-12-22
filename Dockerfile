@@ -1,4 +1,4 @@
-FROM rabbitmq:4.4.1-alpine@sha256:c71e1fed771e837b535e8dc6f54f09b6048190b71e85003d02afc07e6542f0df
+FROM rabbitmq:4.4.2-alpine@sha256:7238c0fb55d0f18f338b675113e8d09222a2bf9749cd3bccc74e88a8fae99151
 
 LABEL org.opencontainers.image.title="rabbitmq-stomp" \
       org.opencontainers.image.description="RabbitMQ with the management, STOMP and Web STOMP plugins enabled" \
